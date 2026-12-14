@@ -1,14 +1,10 @@
-﻿# Web Security Posture Auditor
+# Web Security Posture Auditor
+
+[![CI](https://github.com/Khanu123/web-security-posture-auditor/actions/workflows/tests.yml/badge.svg)](https://github.com/Khanu123/web-security-posture-auditor/actions/workflows/tests.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ![Report preview](docs/screenshots/report-preview.png)
 
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | HTTP security header checks, passive auditing, screenshot preview, tests |
-| Start here | [docs/screenshots/report-preview.png](docs/screenshots/report-preview.png) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 Web Security Posture Auditor passively checks HTTPS usage and common security headers. It is designed for safe, authorized appsec review without crawling, fuzzing, or exploiting targets.
 
 ## Features

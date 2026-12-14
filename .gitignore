@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 .venv/
 web_security_report.md
+*.pyc
+*.egg-info/
+.pytest_cache/
